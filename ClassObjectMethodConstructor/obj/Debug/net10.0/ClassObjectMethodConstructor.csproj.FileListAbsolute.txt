@@ -1,0 +1,14 @@
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\bin\Debug\net10.0\ClassObjectMethodConstructor.exe
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\bin\Debug\net10.0\ClassObjectMethodConstructor.deps.json
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\bin\Debug\net10.0\ClassObjectMethodConstructor.runtimeconfig.json
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\bin\Debug\net10.0\ClassObjectMethodConstructor.dll
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\bin\Debug\net10.0\ClassObjectMethodConstructor.pdb
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.AssemblyInfo.cs
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.dll
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\refint\ClassObjectMethodConstructor.dll
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.pdb
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ClassObjectMethodConstructor.genruntimeconfig.cache
+C:\Users\ACER\Desktop\collage\3rd Year\5th sem\Application Develpement\week 4\workshop\ClassObjectMethodConstructor\obj\Debug\net10.0\ref\ClassObjectMethodConstructor.dll
