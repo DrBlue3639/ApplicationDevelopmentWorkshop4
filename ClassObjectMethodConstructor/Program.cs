@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.Design.Serialization;
+using System.Runtime.ExceptionServices;
 
 public class Program
 {
@@ -55,5 +56,57 @@ public class Program
 
         int allSum = pd.SumAll(10,20,30);
         Console.WriteLine(allSum);
+
+        Console.WriteLine("\n\n\n");
+
+
+
+        Player player1 = new Player();
+        Player player2 = new Player("Vanja", 60, 42000);
+
+        Console.WriteLine(player1.playerName);
+        Console.WriteLine(player1.level);
+        Console.WriteLine(player1.health);
+
+        Console.WriteLine("\n");
+
+        Console.WriteLine(player2.playerName);
+        Console.WriteLine(player2.level);
+        Console.WriteLine(player2.health);
+
+        Console.Write("Enter a day: ");
+        string day = Console.ReadLine();
+
+        if (day == "Friday" || day == "Saturday")
+        {
+            Console.WriteLine("it is: " + DayType.Weekend);
+        }
+        else
+        {
+            Console.WriteLine("it is: " + DayType.Weekday);
+        }
+
+        Console.WriteLine("first book");
+        Console.WriteLine("book1");
+
+        Book book1 = new Book ("atomic Habits", "vanja", 650);
+
+        Book book2 = book1 with
+        {
+            title = "Harry Potter",
+            price = 2000
+        };
+
+        Console.WriteLine("first book");
+        Console.WriteLine(book1);
+
+        var (title, author, price) = book2;
+
+        Console.WriteLine("Second Book:");
+        Console.WriteLine("Title: " + title);
+        Console.WriteLine("Author: " + author);
+        Console.WriteLine("Price: " + price);
+        
+
     }
 }
